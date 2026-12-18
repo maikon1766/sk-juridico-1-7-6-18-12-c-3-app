@@ -1,22 +1,22 @@
 # 📋 Plano do projeto: SK-Juridico-1-7-6-18-12-C (3)
 
-_Gerado em 18/12/2026, 11:22:45 — sem IA, lendo os arquivos._
+_Gerado em 18/12/2026, 11:31:57 — sem IA, lendo os arquivos._
 
 ## 📊 Visão geral
 | Item | Valor |
 |---|---|
-| Arquivos | 688 |
-| Linhas | 104.079 |
-| Telas/páginas | 96 |
+| Arquivos | 734 |
+| Linhas | 113.212 |
+| Telas/páginas | 97 |
 | Rotas do backend | 212 |
 | Chamadas do app | 164 |
 | Tabelas do banco | 20 |
 | Variáveis de ambiente | 41 |
 
-**Linguagens:** JavaScript (406), TypeScript (React) (94), TypeScript (40), HTML (35), Markdown (29), Imagem (20), Python (15), Outros (11), JSON (11), CSS (8), Batch (Windows) (8), Shell (7), Imagem SVG (3), YAML (1)
+**Linguagens:** JavaScript (408), TypeScript (React) (94), Imagem (50), TypeScript (40), HTML (37), Markdown (31), Python (15), JSON (14), Outros (11), CSS (8), Batch (Windows) (8), Imagem SVG (7), Shell (7), YAML (2), Ícone (2)
 
 ## 💡 O que fazer (em ordem)
-1. 🧹 Tirar a Replit de 120 arquivo(s) (🏗️ Preparar → Fazer tudo)
+1. 🧹 Tirar a Replit de 122 arquivo(s) (🏗️ Preparar → Fazer tudo)
 2. 🖥️ O projeto tem backend próprio: para funcionar fora da Replit ele precisa ficar ligado num servidor (Render, Railway, Vercel) ou virar funções
 3. 🔐 Criar um .env.example com: AI_INTEGRATIONS_GEMINI_API_KEY, AI_INTEGRATIONS_GEMINI_BASE_URL, API_URL, APP_PASSWORD, BASE_PATH, BASE_URL, BIRDID_CLIENT_ID, BIRDID_CLIENT_SECRET, DADOS_EM, DATABASE_URL, DATAJUD_API_KEY, DATAJUD_KEY… (os valores você coloca no servidor, nunca no código)
 4. 🗄️ Precisa de banco de dados (20 tabela(s)) — Neon ou Supabase servem, grátis
@@ -25,6 +25,7 @@ _Gerado em 18/12/2026, 11:22:45 — sem IA, lendo os arquivos._
 - `client/index.html`
 - `client/src/App.tsx`
 - `client/src/main.tsx`
+- `index.html`
 - `server/app.ts`
 - `server/index.ts`
 - `server/routes/index.ts`
@@ -142,6 +143,7 @@ _Gerado em 18/12/2026, 11:22:45 — sem IA, lendo os arquivos._
 | `/templates-juridicos` | client/src/pages/templates-juridicos.tsx |
 | `/token-generator` | client/src/pages/token-generator.tsx |
 | `/tramitacao` | client/src/pages/tramitacao.tsx |
+| `index.html` | index.html |
 
 ## 🖥️ Rotas do backend
 | Método | Rota | Arquivo |
@@ -873,10 +875,12 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 - client/public/ferramentas/mini-juridico/js/lib/sk-backup.js
 - client/public/ferramentas/mini-juridico/sw.js
 - client/public/sk-porteiro.js
+- client/service-worker.js
 - client/src/pages/codigo.tsx
 - client/src/pages/legal-assistant.tsx
 - electron/main-antigo-1.7.0.js
 - server/routes/ai.ts
+- service-worker.js
 
 ## 🔁 Roteiro para recriar fora da Replit
 1. Importar o projeto no Mini SK e tocar em 🏗️ Preparar → ✅ Fazer tudo (tira a Replit, cria os arquivos que faltam).
@@ -890,8 +894,27 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 ```
 ├─ 📁 .github/
 │  └─ 📁 workflows/
+│     ├─ apk.yml
 │     └─ juridico.yml
 ├─ 📁 client/
+│  ├─ 📁 icons/
+│  │  ├─ apple-touch-icon.png
+│  │  ├─ icon-128.png
+│  │  ├─ icon-144.png
+│  │  ├─ icon-152.png
+│  │  ├─ icon-16.png
+│  │  ├─ icon-180.png
+│  │  ├─ icon-192.png
+│  │  ├─ icon-32.png
+│  │  ├─ icon-384.png
+│  │  ├─ icon-48.png
+│  │  ├─ icon-512.png
+│  │  ├─ icon-72.png
+│  │  ├─ icon-96.png
+│  │  ├─ icon.svg
+│  │  ├─ maskable-192.png
+│  │  ├─ maskable-512.png
+│  │  └─ maskable.svg
 │  ├─ 📁 public/
 │  │  ├─ 📁 ferramentas/
 │  │  │  ├─ 📁 meu-chat/
@@ -1236,7 +1259,11 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 │  │  ├─ App.tsx
 │  │  ├─ index.css
 │  │  └─ main.tsx
-│  └─ index.html
+│  ├─ 404.html
+│  ├─ favicon.ico
+│  ├─ index.html
+│  ├─ manifest.json
+│  └─ service-worker.js
 ├─ 📁 electron/
 │  ├─ antigo-package.json
 │  ├─ antigo-preload.js
@@ -1246,47 +1273,24 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 ├─ 📁 ferramentas/
 │  ├─ permissoes-android.cjs
 │  └─ voltar-android.cjs
+├─ 📁 icons/
+│  ├─ apple-touch-icon.png
+│  ├─ icon-128.png
+│  ├─ icon-144.png
+│  ├─ icon-152.png
+│  ├─ icon-16.png
+│  ├─ icon-180.png
+│  ├─ icon-192.png
+│  ├─ icon-32.png
+│  ├─ icon-384.png
+│  ├─ icon-48.png
+│  ├─ icon-512.png
+│  ├─ icon-72.png
+│  ├─ icon-96.png
+│  ├─ icon.svg
+│  ├─ maskable-192.png
+│  ├─ maskable-512.png
+│  └─ maskable.svg
 ├─ 📁 server/
-│  ├─ 📁 lib/
-│  │  ├─ .gitkeep
-│  │  └─ logger.ts
-│  ├─ 📁 middleware/
-│  │  └─ jwt-auth.ts
-│  ├─ 📁 middlewares/
-│  │  └─ .gitkeep
-│  ├─ 📁 routes/
-│  │  ├─ ai.ts
-│  │  ├─ assinatura.ts
-│  │  ├─ auth-jwt.ts
-│  │  ├─ colaborativo.ts
-│  │  ├─ compat.ts
-│  │  ├─ crud.ts
-│  │  ├─ drive-sync.ts
-│  │  ├─ extra.ts
-│  │  ├─ health.ts
-│  │  ├─ index.ts
-│  │  ├─ integracoes.ts
-│  │  ├─ jurisprudencia.ts
-│  │  ├─ ollama.ts
-│  │  ├─ pje.ts
-│  │  ├─ prazos.ts
-│  │  ├─ settings.ts
-│  │  ├─ status.ts
-│  │  └─ upload.ts
-│  ├─ app.ts
-│  ├─ cacador-erros.ts
-│  ├─ file-storage.ts
-│  ├─ gemini-ponte.ts
-│  ├─ gemini-reserva.ts
-│  ├─ index.ts
-│  ├─ local-config.ts
-│  └─ storage.ts
-├─ 📁 shared/
-│  ├─ db.ts
-│  ├─ modelos-ia.ts
-│  └─ schema.ts
-├─ .gitignore
-├─ .npmrc
-├─ build-server.mjs
-… (9 linhas a mais)
+… (57 linhas a mais)
 ```
