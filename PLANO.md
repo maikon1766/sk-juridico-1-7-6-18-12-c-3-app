@@ -1,19 +1,19 @@
 # 📋 Plano do projeto: SK-Juridico-1-7-6-18-12-C (3)
 
-_Gerado em 18/12/2026, 11:31:57 — sem IA, lendo os arquivos._
+_Gerado em 18/12/2026, 11:34:47 — sem IA, lendo os arquivos._
 
 ## 📊 Visão geral
 | Item | Valor |
 |---|---|
-| Arquivos | 734 |
-| Linhas | 113.212 |
+| Arquivos | 735 |
+| Linhas | 113.261 |
 | Telas/páginas | 97 |
 | Rotas do backend | 212 |
 | Chamadas do app | 164 |
 | Tabelas do banco | 20 |
 | Variáveis de ambiente | 41 |
 
-**Linguagens:** JavaScript (408), TypeScript (React) (94), Imagem (50), TypeScript (40), HTML (37), Markdown (31), Python (15), JSON (14), Outros (11), CSS (8), Batch (Windows) (8), Imagem SVG (7), Shell (7), YAML (2), Ícone (2)
+**Linguagens:** JavaScript (408), TypeScript (React) (94), Imagem (50), TypeScript (40), HTML (37), Markdown (31), Python (15), JSON (14), Outros (11), CSS (8), Batch (Windows) (8), Imagem SVG (7), Shell (7), YAML (3), Ícone (2)
 
 ## 💡 O que fazer (em ordem)
 1. 🧹 Tirar a Replit de 122 arquivo(s) (🏗️ Preparar → Fazer tudo)
@@ -756,7 +756,7 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 - huggingface.co
 
 ## 📦 Peças principais (dependências)
-`@google/genai` · `@hookform/resolvers` · `@radix-ui/react-accordion` · `@radix-ui/react-alert-dialog` · `@radix-ui/react-aspect-ratio` · `@radix-ui/react-avatar` · `@radix-ui/react-checkbox` · `@radix-ui/react-collapsible` · `@radix-ui/react-context-menu` · `@radix-ui/react-dialog` · `@radix-ui/react-dropdown-menu` · `@radix-ui/react-hover-card` · `@radix-ui/react-label` · `@radix-ui/react-menubar` · `@radix-ui/react-navigation-menu` · `@radix-ui/react-popover` · `@radix-ui/react-progress` · `@radix-ui/react-radio-group` · `@radix-ui/react-scroll-area` · `@radix-ui/react-select` · `@radix-ui/react-separator` · `@radix-ui/react-slider` · `@radix-ui/react-slot` · `@radix-ui/react-switch` · `@radix-ui/react-tabs` · `@radix-ui/react-toast` · `@radix-ui/react-toggle` · `@radix-ui/react-toggle-group` · `@radix-ui/react-tooltip` · `@tailwindcss/typography` · `@tailwindcss/vite` · `@tanstack/react-query` · `@tiptap/extension-color` · `@tiptap/extension-font-family` · `@tiptap/extension-heading` · `@tiptap/extension-highlight` · `@tiptap/extension-link` · `@tiptap/extension-paragraph` · `@tiptap/extension-table` · `@tiptap/extension-table-cell` · `@tiptap/extension-table-header` · `@tiptap/extension-table-row` · `@tiptap/extension-text-align` · `@tiptap/extension-text-style` · `@tiptap/extension-underline` · `@tiptap/pm` · `@tiptap/react` · `@tiptap/starter-kit` · `@types/connect-pg-simple` · `@types/express-session` · `@types/jsonwebtoken` · `@types/multer` · `@types/node` · `@types/react` · `@types/react-dom` · `@vitejs/plugin-react` · `adm-zip` · `class-variance-authority` · `clsx` · `cmdk` · `connect-pg-simple` · `cookie-parser` · `cors` · `date-fns` · `docx` · `drizzle-orm` · `drizzle-zod` · `embla-carousel-react` · `express` · `express-rate-limit` · `express-session` · `framer-motion` · `html-entities` · `input-otp` · `jsonwebtoken` · `lucide-react` · `mammoth` · `memorystore` · `msedge-tts` · `multer` · `next-themes` · `openai` · `p-limit` · `p-retry` · `pdfjs-dist` · `pg` · `pino` · `pino-http` · `react` · `react-day-picker` · `react-dom` · `react-hook-form` · `react-icons` · `react-resizable-panels` · `recharts` · `sonner` · `tailwind-merge` · `tailwindcss` · `tesseract.js` · `tw-animate-css` · `vaul` · `vite` · `wouter` · `zod`
+`@capacitor/android` · `@capacitor/core` · `@google/genai` · `@hookform/resolvers` · `@radix-ui/react-accordion` · `@radix-ui/react-alert-dialog` · `@radix-ui/react-aspect-ratio` · `@radix-ui/react-avatar` · `@radix-ui/react-checkbox` · `@radix-ui/react-collapsible` · `@radix-ui/react-context-menu` · `@radix-ui/react-dialog` · `@radix-ui/react-dropdown-menu` · `@radix-ui/react-hover-card` · `@radix-ui/react-label` · `@radix-ui/react-menubar` · `@radix-ui/react-navigation-menu` · `@radix-ui/react-popover` · `@radix-ui/react-progress` · `@radix-ui/react-radio-group` · `@radix-ui/react-scroll-area` · `@radix-ui/react-select` · `@radix-ui/react-separator` · `@radix-ui/react-slider` · `@radix-ui/react-slot` · `@radix-ui/react-switch` · `@radix-ui/react-tabs` · `@radix-ui/react-toast` · `@radix-ui/react-toggle` · `@radix-ui/react-toggle-group` · `@radix-ui/react-tooltip` · `@tailwindcss/typography` · `@tailwindcss/vite` · `@tanstack/react-query` · `@tiptap/extension-color` · `@tiptap/extension-font-family` · `@tiptap/extension-heading` · `@tiptap/extension-highlight` · `@tiptap/extension-link` · `@tiptap/extension-paragraph` · `@tiptap/extension-table` · `@tiptap/extension-table-cell` · `@tiptap/extension-table-header` · `@tiptap/extension-table-row` · `@tiptap/extension-text-align` · `@tiptap/extension-text-style` · `@tiptap/extension-underline` · `@tiptap/pm` · `@tiptap/react` · `@tiptap/starter-kit` · `@types/connect-pg-simple` · `@types/express-session` · `@types/jsonwebtoken` · `@types/multer` · `@types/node` · `@types/react` · `@types/react-dom` · `@vitejs/plugin-react` · `adm-zip` · `class-variance-authority` · `clsx` · `cmdk` · `connect-pg-simple` · `cookie-parser` · `cors` · `date-fns` · `docx` · `drizzle-orm` · `drizzle-zod` · `embla-carousel-react` · `express` · `express-rate-limit` · `express-session` · `framer-motion` · `html-entities` · `input-otp` · `jsonwebtoken` · `lucide-react` · `mammoth` · `memorystore` · `msedge-tts` · `multer` · `next-themes` · `openai` · `p-limit` · `p-retry` · `pdfjs-dist` · `pg` · `pino` · `pino-http` · `react` · `react-day-picker` · `react-dom` · `react-hook-form` · `react-icons` · `react-resizable-panels` · `recharts` · `sonner` · `tailwind-merge` · `tailwindcss` · `tesseract.js` · `tw-animate-css` · `vaul` · `vite` · `wouter` · `zod`
 
 ## 🧹 Arquivos com coisa da Replit
 - client/public/ferramentas/meu-chat/js/11-online.js
@@ -894,6 +894,7 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 ```
 ├─ 📁 .github/
 │  └─ 📁 workflows/
+│     ├─ apk-capacitor.yml
 │     ├─ apk.yml
 │     └─ juridico.yml
 ├─ 📁 client/
@@ -1291,6 +1292,5 @@ _Só os nomes. Os valores (chaves, senhas) nunca vão no código nem no GitHub._
 │  ├─ maskable-192.png
 │  ├─ maskable-512.png
 │  └─ maskable.svg
-├─ 📁 server/
-… (57 linhas a mais)
+… (58 linhas a mais)
 ```
