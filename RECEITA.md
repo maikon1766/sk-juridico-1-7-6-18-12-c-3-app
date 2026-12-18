@@ -1,6 +1,6 @@
 # 🧬 Receita para recriar: SK Jurídico — Assistente IA
 
-_Gerada sem IA, lendo 734 arquivo(s). Serve para remontar este app como HTML modular — com qualquer IA, um arquivo por vez._
+_Gerada sem IA, lendo 735 arquivo(s). Serve para remontar este app como HTML modular — com qualquer IA, um arquivo por vez._
 
 ## 1. O que é
 

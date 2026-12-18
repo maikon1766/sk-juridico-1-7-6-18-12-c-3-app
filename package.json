@@ -149,9 +149,9 @@
   },
   "main": "electron/main.cjs",
   "build": {
-    "appId": "br.adv.skjuridico.pc.nteste12181442",
-    "productName": "SK Juridico (teste 12181442)",
-    "executableName": "SK-Juridico-nteste12181442",
+    "appId": "br.adv.skjuridico.pc.nteste12181450",
+    "productName": "SK Juridico (teste 12181450)",
+    "executableName": "SK-Juridico-nteste12181450",
     "directories": {
       "output": "release"
     },
@@ -175,12 +175,12 @@
       "perMachine": false,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "SK Juridico (teste 12181442)",
-      "artifactName": "SK-Juridico-nteste12181442-Instalar.exe"
+      "shortcutName": "SK Juridico (teste 12181450)",
+      "artifactName": "SK-Juridico-nteste12181450-Instalar.exe"
     },
     "portable": {
-      "artifactName": "SK-Juridico-nteste12181442-sem-instalar.exe"
+      "artifactName": "SK-Juridico-nteste12181450-sem-instalar.exe"
     }
   },
-  "portaDoPrograma": 8484
+  "portaDoPrograma": 8571
 }

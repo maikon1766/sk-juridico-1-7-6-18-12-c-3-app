@@ -1,6 +1,6 @@
 # 📋 Plano do projeto: SK-Juridico-1-7-6-18-12-C (3)
 
-_Gerado em 18/12/2026, 11:34:47 — sem IA, lendo os arquivos._
+_Gerado em 18/12/2026, 11:49:53 — sem IA, lendo os arquivos._
 
 ## 📊 Visão geral
 | Item | Valor |
