@@ -1,0 +1,19 @@
+# ⚖️ SK Jurídico 1.7.6 — conserto de 18/12 (C)
+
+## O que foi consertado
+- **🧩 Plano B (a "recepção" dentro do app):** quando não tem servidor (APK, PWA, abrir pelo index, Servir), a IA agora usa **qualquer chave** que você salvou: Gemini, OpenRouter, Groq ou a Chave Própria. Antes era só Gemini.
+- As chaves de **Groq/OpenRouter salvas em Configurações** agora ficam guardadas no aparelho (antes davam erro sem servidor), e a tela Configurações mostra ✓ quando tem chave.
+- **Ler PDF e Word** (botão Arquivo), **baixar Word** (.docx com margens ABNT), **buscar jurisprudência no DataJud** e **ler site** agora funcionam sem servidor (o arquivo `client/public/sk-porteiro.js` faz isso no aparelho).
+- A página do **🦙 Ollama** também usa o plano B (não dá mais "HTTP 501").
+- Templates: um modelo sem texto não derruba mais a tela.
+- Tirei a pasta `_sobras-do-replit` (lixo do Replit).
+- **Servidor sem banco (Termux / PC sem Neon):** 📅 Prazos e alertas não dão mais erro 500 — ficam guardados no próprio jurídico. Assinaturas e Drive mostram lista vazia em vez de erro.
+- **🧰 Kits atualizados** (Ferramentas): ⚖️ Mini Jurídico 18/12-AQ, 🐞 Caça-Bug 2.35 e 💬 Meu Chat 08/12-D — todos com o AI Studio 18/12-U.
+
+## Como montar (o GitHub faz tudo — o celular não precisa aguentar nada)
+1. Mande esta pasta para um repositório **privado** no GitHub (pelo Caça-Bug / Mini SK: ☁️ GitHub → enviar). **Não mande o arquivo .env.**
+2. GitHub → **Actions** → **"Montar o SK Jurídico"** → **Run workflow**.
+3. Quando ficar verde ✔, em **Artifacts**:
+   - **Juridico-abre-pelo-index** → o index.html que abre sozinho (celular, Netlify, PWA);
+   - **Juridico-APK** → o app Android.
+4. No app: **Configurações → Chaves IA** → cole a chave do Gemini (grátis em aistudio.google.com) ou OpenRouter/Groq → Salvar.
